@@ -36,7 +36,7 @@ public:
     
     bool deQueue() {
 
-        if(front == -1 & rear == -1){ //underflow
+        if(front == -1 && rear == -1){ //underflow
            return false;
 
         }else if(front == rear){ //single element
@@ -82,6 +82,10 @@ public:
         }else{
             return false;
         }
+    }
+
+    ~MyCircularQueue(){
+        delete[] arr;
     }
 };
 
