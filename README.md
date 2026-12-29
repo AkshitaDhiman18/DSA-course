@@ -181,6 +181,7 @@
 | [0143-reorder-list](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0445-add-two-numbers-ii) |
@@ -359,6 +360,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0232-implement-queue-using-stacks) |
 | [0707-design-linked-list](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0901-online-stock-span) |
 ## Doubly-Linked List
@@ -386,6 +388,7 @@
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0387-first-unique-character-in-a-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Simulation
