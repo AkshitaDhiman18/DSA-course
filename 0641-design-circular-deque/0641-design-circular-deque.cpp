@@ -73,7 +73,7 @@ public:
     bool deleteLast() {
 
         //underflow
-        if(rear == -1 && rear == -1){
+        if(front == -1 && rear == -1){
             return false;
         }else if(front == rear){ //single element
             front= -1;
