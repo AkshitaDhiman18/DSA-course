@@ -25,22 +25,30 @@ public:
         
         if(s2.empty()){  //is empty hai toh reverse krwado
             reverse();
-            int i=s2.top();
-            s2.pop();
-            return i;
+            if(!s2.empty()){
+                int i=s2.top();
+                s2.pop();
+                return i;
+            }
         }else{ //if empty nhai hai toh meams already top element present hai toh simply pop it
             int i=s2.top();
             s2.pop();
             return i;
         }
+
+        return -1;
     }
     
     int peek() {
         if(s2.empty()){
             reverse();
+
+            if(!s2.empty()) return s2.top();
+        }else{
+            return s2.top();
         }
 
-        return s2.top();
+        return -1;
           
     }
     
