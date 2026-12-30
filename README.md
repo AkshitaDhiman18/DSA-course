@@ -183,6 +183,7 @@
 | [0143-reorder-list](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0394-decode-string) |
@@ -364,6 +365,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0641-design-circular-deque) |
@@ -394,6 +396,7 @@
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0622-design-circular-queue) |
