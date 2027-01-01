@@ -1,7 +1,9 @@
 class Solution {
 public:
     int timeRequiredToBuy(vector<int>& tickets, int k) {
-        queue<int> q;
+
+        //approach 1: queue simulatiom
+        /*queue<int> q;
 
         int n= tickets.size();
 
@@ -23,8 +25,25 @@ public:
             }
         }
 
-        return time_taken;
+        return time_taken;*/
+
+        //approach 2: mathematics
 
         
+        int time_taken=0;
+        for(int i=0; i<tickets.size(); i++){
+
+            if(i<k){
+                time_taken+=min(tickets[k], tickets[i]);
+            }else if(i==k){
+                time_taken+=tickets[i];
+            }else if(i>k){
+                time_taken+=min(tickets[k]-1, tickets[i]);
+            }
+
+            }
+
+            return time_taken;
+
     }
 };
