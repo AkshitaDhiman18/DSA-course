@@ -61,6 +61,7 @@
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [2073-time-needed-to-buy-tickets](https://github.com/AkshitaDhiman18/DSA-course/tree/master/2073-time-needed-to-buy-tickets) |
 | [2187-minimum-time-to-complete-trips](https://github.com/AkshitaDhiman18/DSA-course/tree/master/2187-minimum-time-to-complete-trips) |
 ## Binary Search
 |  |
@@ -405,6 +406,7 @@
 | [0641-design-circular-deque](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0641-design-circular-deque) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/AkshitaDhiman18/DSA-course/tree/master/2073-time-needed-to-buy-tickets) |
 ## Simulation
 |  |
 | ------- |
@@ -412,6 +414,7 @@
 | [0844-backspace-string-compare](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0844-backspace-string-compare) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/AkshitaDhiman18/DSA-course/tree/master/2073-time-needed-to-buy-tickets) |
 ## Quicksort
 |  |
 | ------- |
