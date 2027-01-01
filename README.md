@@ -374,6 +374,7 @@
 | [0641-design-circular-deque](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0933-number-of-recent-calls) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -404,6 +405,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0641-design-circular-deque) |
+| [0933-number-of-recent-calls](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/AkshitaDhiman18/DSA-course/tree/master/2073-time-needed-to-buy-tickets) |
@@ -449,4 +451,5 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
