@@ -1,8 +1,6 @@
 class RecentCounter {
 public:
-    int counter;
     RecentCounter() {
-        counter=0;
         
     }
 
