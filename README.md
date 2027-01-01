@@ -57,6 +57,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1539-kth-missing-positive-number) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -199,6 +200,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/AkshitaDhiman18/DSA-course/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Monotonic Stack
 |  |
@@ -401,12 +403,14 @@
 | [0387-first-unique-character-in-a-string](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0641-design-circular-deque) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Simulation
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/AkshitaDhiman18/DSA-course/tree/master/0844-backspace-string-compare) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AkshitaDhiman18/DSA-course/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Quicksort
 |  |
