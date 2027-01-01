@@ -14,7 +14,7 @@ public:
         int b1= t-3000;
         int b2= t;
 
-        int i=0;
+        /*int i=0;
         int size=q.size();
         while(i<size){
             int x= q.front();
@@ -31,7 +31,21 @@ public:
             i++;
         }
 
+        return counter;*/
+
+        if((b1<=q.front()) && (b2>=q.front())){
+            counter=q.size();
+        }else{
+            while(!(b1<=q.front()) && (b2>=q.front())){
+                q.pop();
+            }
+
+            counter=q.size();
+        }
+
         return counter;
+      
+        
 
         
     }
