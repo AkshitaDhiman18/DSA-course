@@ -17,7 +17,7 @@ public:
 
         int count=0;
 
-        while(!q.empty() && count != q.size()){
+        while(!q.empty() && count != q.size()){ //jb tk queue empty na hoye aur count bhi q.size() se equal na hoye check krte rho
 
             if(q.front() != s.top()){
                 int value= q.front();
