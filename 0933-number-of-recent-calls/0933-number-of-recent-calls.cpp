@@ -36,7 +36,7 @@ public:
         if((b1<=q.front()) && (b2>=q.front())){
             counter=q.size();
         }else{
-            while(!(b1<=q.front()) && (b2>=q.front())){
+            while(!q.empty() && !((b1<=q.front()) && (b2>=q.front()))){
                 q.pop();
             }
 
